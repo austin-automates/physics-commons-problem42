@@ -1,0 +1,8 @@
+# compiled optimizer binaries (built by reproduce/build.sh)
+reproduce/thermo/thermo_superopt_v3
+reproduce/thermo/thermo_superopt_v6b
+reproduce/thermo/thermo_superopt_v7
+reproduce/miner/thermo_mitm/mitm3_expanded
+__pycache__/
+*.pyc
+*.slp.raw

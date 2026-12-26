@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 51.2915, "cost_n6": 2199, "cost_n5": null, "track_scores": {"n6": 64.1144, "n5": 0.0}, "records_version": "732569e3ac6c", "message": "n6.slp correct, 2199 operations (degree bound 17703789069391) | track scores n6 64.1144, n5 0.0000 | 0.8s | using built-in records (records file not present)"}

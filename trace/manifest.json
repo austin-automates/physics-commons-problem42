@@ -1,0 +1,38 @@
+{
+  "format": "pc-trace/1",
+  "problem": "Problem 42",
+  "models": [],
+  "harness": "reconstructed from research logs",
+  "started": "2025-12-25T18:12:08Z",
+  "ended": "2026-12-26T13:07:00Z",
+  "events": 29,
+  "events_with_time": 29,
+  "complete": false,
+  "omitted": [
+    "This is a reconstruction of the discovery milestones from the research logs, audit reports and artifact file timestamps. It is not an export of the original agent sessions, which were not kept in an exportable form.",
+    "Individual tool calls, intermediate experiments and conversational turns are not included; only milestones, ruled-out attempts and the official check are recorded.",
+    "Entries marked 'placeholder time' are ordered correctly relative to neighbouring milestones, but their clock time is not recorded in the logs.",
+    "Milestone times are file modification times (UTC) of the corresponding artifacts.",
+    "Local filesystem paths were replaced by generic descriptions."
+  ],
+  "removed": {},
+  "unreadable_lines": 0,
+  "kind": "log",
+  "sources": [
+    {
+      "name": "thermo research log (log.md)",
+      "sha256": "4253a818fd10224270150a6dd9a16dfcee8d186aa54bb11c9e25bc03b47e8062",
+      "records": 539
+    },
+    {
+      "name": "internal audit of Round 35 strict",
+      "sha256": "84a05864ca35c0e52f868ef261e68660c81a4678887006189e97594958ab1d41",
+      "records": 101
+    },
+    {
+      "name": "staged submission write-up",
+      "sha256": "409390e3a0296e0b1118e1508e093d425f818a75d9d169c800f8832df7de3d40",
+      "records": 57
+    }
+  ]
+}
