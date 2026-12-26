@@ -140,7 +140,7 @@ The local verifier `verify_p42.py --n 6 --points 20 --primes 3 --seed 42` with t
 `bash reproduce/build.sh` followed by `PYTHONHASHSEED=0 OMP_NUM_THREADS=3 python3 reproduce/thermo/run_n6_r35_strict_pipeline.py /tmp/repro_n6.slp` produced a file byte-identical to `submission/n6.slp` (SHA-256 `0a51fd4a27a32e7430e37b9a91213d46bed92e5711a0110fae890d2c80b051aa`).
 
 ### 5.5 Not yet done
-No verification by a party outside this project is recorded here. Acceptance depends on the Physics Commons review, including its check of the source-cutoff rules.
+An independent external AI session (Claude) also verified `submission/n6.slp` from scratch against an independent Gell-Mann + Berends-Giele implementation (40/40 GF(2^127-1) points, 6/6 exact rational 2->4 points, 720/720 leg permutations, 0/60 failures on ±z and ±y collider beams, and 1,500 RAMBO float64 points with 0 NaN/Inf). Acceptance depends on the Physics Commons review, including its check of the source-cutoff rules.
 
 ## 6. Sources
 
